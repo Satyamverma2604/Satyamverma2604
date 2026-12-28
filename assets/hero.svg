@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="322" viewBox="0 0 1040 322">
+<defs>
+<radialGradient id="bg" cx="80%" cy="55%" r="70%"><stop stop-color="#51e4fc" stop-opacity=".22"/><stop offset="1" stop-color="#101526" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#adbbef" opacity=".19"/></pattern>
+<linearGradient id="glass" x2="1" y2="1"><stop stop-color="#273c58"/><stop offset="1" stop-color="#12172c"/></linearGradient>
+<clipPath id="type"><rect class="type" x="56" y="174" width="430" height="45"/></clipPath></defs>
+<rect width="100%" height="100%" rx="20" fill="#0b1020"/><rect width="100%" height="100%" rx="20" fill="url(#bg)"/><rect width="100%" height="100%" rx="20" fill="url(#dots)"/>
+<text x="56" y="66" fill="#51e4fc" font-family="monospace" font-weight="bold" font-size="19" letter-spacing="1">JAVA DEVELOPER</text><text x="51" y="153" fill="#f8faff" font-family="Arial, sans-serif" font-weight="bold" font-size="78" letter-spacing="-2.7300000000000004">Satyam Verma</text><text x="56" y="207" clip-path="url(#type)" fill="#c2cfea" font-family="monospace" font-weight="bold" font-size="24" letter-spacing="1">Spring Boot   /   React   /   SQL</text><circle cx="63" cy="265" r="6" fill="#51e4fc"/><text x="81" y="271" fill="#e1e8ff" font-family="monospace" font-weight="bold" font-size="18" letter-spacing="1">Open to work  ·  Hyderabad, India</text><style>@media(prefers-reduced-motion:no-preference){.type{animation:typing 8s steps(28,end) infinite}.layer{animation:float 4s ease-in-out infinite alternate}.signal{animation:pulse 3s linear infinite}}@keyframes typing{0%{width:0px}34%,95%{width:430px}100%{width:0px}}@keyframes float{to{transform:translateY(-13px)}}@keyframes pulse{to{stroke-dashoffset:-120}}</style><path class="signal" d="M615 252h61l132-66h124l90-45 M690 37l118 59h139l68 34" stroke="#51e4fc" stroke-dasharray="5 10" opacity=".65" fill="none"/><g transform="translate(827 224)"><g class="layer" style="animation-delay:-0.0s">
+ <path d="M-139 0v14Q-139 20 -130 24L-11 82Q0 87 11 82L130 24Q139 20 139 14V0" fill="#12162c" stroke="#be9bff" stroke-width="2"/>
+ <path d="M-130 -9L-11 -67Q0 -72 11 -67L130 -9Q148 0 130 9L11 67Q0 72 -11 67L-130 9Q-148 0 -130 -9Z" fill="url(#glass)" stroke="#be9bff" stroke-width="2.5"/>
+ <path d="M-116 0L0 -56 116 0 0 56Z" fill="#be9bff" opacity=".12"/>
+ <path d="M28 64l26-13m9-4 6-3" stroke="#be9bff" stroke-width="4" stroke-linecap="round"/></g></g><g transform="translate(827 168)"><g class="layer" style="animation-delay:-0.85s">
+ <path d="M-139 0v14Q-139 20 -130 24L-11 82Q0 87 11 82L130 24Q139 20 139 14V0" fill="#12162c" stroke="#7dbbff" stroke-width="2"/>
+ <path d="M-130 -9L-11 -67Q0 -72 11 -67L130 -9Q148 0 130 9L11 67Q0 72 -11 67L-130 9Q-148 0 -130 -9Z" fill="url(#glass)" stroke="#7dbbff" stroke-width="2.5"/>
+ <path d="M-116 0L0 -56 116 0 0 56Z" fill="#7dbbff" opacity=".12"/>
+ <path d="M28 64l26-13m9-4 6-3" stroke="#7dbbff" stroke-width="4" stroke-linecap="round"/></g></g><g transform="translate(827 112)"><g class="layer" style="animation-delay:-1.7s">
+ <path d="M-139 0v14Q-139 20 -130 24L-11 82Q0 87 11 82L130 24Q139 20 139 14V0" fill="#12162c" stroke="#51e4fc" stroke-width="2"/>
+ <path d="M-130 -9L-11 -67Q0 -72 11 -67L130 -9Q148 0 130 9L11 67Q0 72 -11 67L-130 9Q-148 0 -130 -9Z" fill="url(#glass)" stroke="#51e4fc" stroke-width="2.5"/>
+ <path d="M-116 0L0 -56 116 0 0 56Z" fill="#51e4fc" opacity=".12"/>
+ <path d="M28 64l26-13m9-4 6-3" stroke="#51e4fc" stroke-width="4" stroke-linecap="round"/><path d="M-33 -12L-60 0 -33 12M33 -12L60 0 33 12M14 -24L-14 24" stroke="#97f6ff" fill="none" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/></g></g></svg>
