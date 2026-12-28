@@ -19,7 +19,7 @@ I’m Satyam, a Java developer based in Hyderabad. I build REST APIs with Spring
 <p><strong>From shopping cart to order confirmation</strong></p>
 <p>I built checkout with Razorpay payments and automated confirmation emails. Spring Security and JWT keep inventory controls and order updates restricted to admins.</p>
 <p><code>Spring Security</code> <code>JWT</code> <code>React</code></p>
-<a href="https://clic-kart-frontend.vercel.app/"><strong>Explore the store ↗</strong></a>
+<a href="https://clickart-one.vercel.app/"><strong>Explore the store ↗</strong></a>
 </td>
 <td width="50%" valign="top">
 <img src="./assets/Merkit.svg" width="100%" alt="Merkit · Time capsules">
