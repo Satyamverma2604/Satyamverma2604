@@ -34,7 +34,9 @@ I’m Satyam, a Java developer based in Hyderabad. I build REST APIs with Spring
 
 <img src="./assets/stack.svg" width="100%" alt="Java, JavaScript, SQL, MySQL, Oracle, Spring Boot, Spring Security, Spring Data JPA, Hibernate, REST APIs, React, HTML5, CSS3, Tailwind CSS, Axios, Git, GitHub, Postman, Eclipse and VS Code">
 
-<!-- activity -->
+## GitHub activity
+
+<img src="./assets/activity.svg" width="100%" alt="GitHub contribution calendar and primary languages">
 
 ## Experience and education
 
